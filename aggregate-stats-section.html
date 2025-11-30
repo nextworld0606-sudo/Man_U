@@ -1,0 +1,376 @@
+<!-- Review Card Components -->
+<!-- Individual review cards for e-commerce product display -->
+<!-- Features: metadata, star ratings, helpful votes, source badges, responsive design -->
+
+<!-- Review Card 1: 5-star Amazon review -->
+<article class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow" aria-labelledby="review-1-title">
+  <!-- Review header with metadata -->
+  <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
+    <!-- Author and source info -->
+    <div class="flex-1">
+      <div class="flex items-center gap-2 mb-1">
+        <p class="font-medium text-gray-900">Sarah Johnson</p>
+        <span class="inline-flex items-center px-2 py-0.5 text-xs font-medium bg-orange-100 text-orange-800 rounded-full">
+          Amazon
+        </span>
+      </div>
+      <time datetime="2025-09-15" class="text-sm text-gray-500">September 15, 2025</time>
+    </div>
+    
+    <!-- Star rating display -->
+    <div class="flex items-center gap-2">
+      <div class="flex gap-0.5" aria-label="Rated 5 out of 5 stars">
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="sr-only">5 out of 5 stars</span>
+      </div>
+      <span class="text-sm font-medium text-gray-700">5/5</span>
+    </div>
+  </header>
+
+  <!-- Review content -->
+  <div class="mb-4">
+    <h3 id="review-1-title" class="text-lg font-semibold text-gray-900 mb-2">Excellent quality!</h3>
+    <p class="text-gray-700 leading-relaxed">
+      This USB-C charger works perfectly with my laptop. Fast charging and solid build quality. 
+      Highly recommended for MacBook users.
+    </p>
+  </div>
+
+  <!-- Helpful vote buttons (mockup) -->
+  <footer class="flex items-center gap-4 pt-4 border-t border-gray-100">
+    <p class="text-sm text-gray-600">Was this review helpful?</p>
+    <div class="flex gap-2">
+      <button 
+        type="button" 
+        class="inline-flex items-center gap-1 px-3 py-1 text-sm text-gray-600 hover:text-gray-900 hover:bg-gray-50 rounded-md border border-gray-200 transition-colors"
+        aria-label="Mark this review as helpful"
+      >
+        <span class="text-green-600">👍</span>
+        <span>Yes (12)</span>
+      </button>
+      <button 
+        type="button" 
+        class="inline-flex items-center gap-1 px-3 py-1 text-sm text-gray-600 hover:text-gray-900 hover:bg-gray-50 rounded-md border border-gray-200 transition-colors"
+        aria-label="Mark this review as not helpful"
+      >
+        <span class="text-red-600">👎</span>
+        <span>No (1)</span>
+      </button>
+    </div>
+  </footer>
+</article>
+
+<!-- Review Card 2: 4-star BestBuy review -->
+<article class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow mt-4" aria-labelledby="review-2-title">
+  <!-- Review header with metadata -->
+  <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
+    <!-- Author and source info -->
+    <div class="flex-1">
+      <div class="flex items-center gap-2 mb-1">
+        <p class="font-medium text-gray-900">Mike Chen</p>
+        <span class="inline-flex items-center px-2 py-0.5 text-xs font-medium bg-blue-100 text-blue-800 rounded-full">
+          BestBuy
+        </span>
+      </div>
+      <time datetime="2025-08-22" class="text-sm text-gray-500">August 22, 2025</time>
+    </div>
+    
+    <!-- Star rating display -->
+    <div class="flex items-center gap-2">
+      <div class="flex gap-0.5" aria-label="Rated 4 out of 5 stars">
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-gray-300 text-lg" aria-hidden="true">☆</span>
+        <span class="sr-only">4 out of 5 stars</span>
+      </div>
+      <span class="text-sm font-medium text-gray-700">4/5</span>
+    </div>
+  </header>
+
+  <!-- Review content -->
+  <div class="mb-4">
+    <h3 id="review-2-title" class="text-lg font-semibold text-gray-900 mb-2">Good value, minor issues</h3>
+    <p class="text-gray-700 leading-relaxed">
+      Works well for most devices. Charges my phone and tablet quickly. Only complaint is that it gets 
+      a bit warm during extended use, but nothing concerning. Overall satisfied with the purchase.
+    </p>
+  </div>
+
+  <!-- Helpful vote buttons (mockup) -->
+  <footer class="flex items-center gap-4 pt-4 border-t border-gray-100">
+    <p class="text-sm text-gray-600">Was this review helpful?</p>
+    <div class="flex gap-2">
+      <button 
+        type="button" 
+        class="inline-flex items-center gap-1 px-3 py-1 text-sm text-gray-600 hover:text-gray-900 hover:bg-gray-50 rounded-md border border-gray-200 transition-colors"
+        aria-label="Mark this review as helpful"
+      >
+        <span class="text-green-600">👍</span>
+        <span>Yes (8)</span>
+      </button>
+      <button 
+        type="button" 
+        class="inline-flex items-center gap-1 px-3 py-1 text-sm text-gray-600 hover:text-gray-900 hover:bg-gray-50 rounded-md border border-gray-200 transition-colors"
+        aria-label="Mark this review as not helpful"
+      >
+        <span class="text-red-600">👎</span>
+        <span>No (2)</span>
+      </button>
+    </div>
+  </footer>
+</article>
+
+<!-- Review Card 3: 2-star Target review -->
+<article class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow mt-4" aria-labelledby="review-3-title">
+  <!-- Review header with metadata -->
+  <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
+    <!-- Author and source info -->
+    <div class="flex-1">
+      <div class="flex items-center gap-2 mb-1">
+        <p class="font-medium text-gray-900">Jessica Martinez</p>
+        <span class="inline-flex items-center px-2 py-0.5 text-xs font-medium bg-red-100 text-red-800 rounded-full">
+          Target
+        </span>
+      </div>
+      <time datetime="2025-07-10" class="text-sm text-gray-500">July 10, 2025</time>
+    </div>
+    
+    <!-- Star rating display -->
+    <div class="flex items-center gap-2">
+      <div class="flex gap-0.5" aria-label="Rated 2 out of 5 stars">
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-amber-400 text-lg" aria-hidden="true">★</span>
+        <span class="text-gray-300 text-lg" aria-hidden="true">☆</span>
+        <span class="text-gray-300 text-lg" aria-hidden="true">☆</span>
+        <span class="text-gray-300 text-lg" aria-hidden="true">☆</span>
+        <span class="sr-only">2 out of 5 stars</span>
+      </div>
+      <span class="text-sm font-medium text-gray-700">2/5</span>
+    </div>
+  </header>
+
+  <!-- Review content -->
+  <div class="mb-4">
+    <h3 id="review-3-title" class="text-lg font-semibold text-gray-900 mb-2">Disappointing durability</h3>
+    <p class="text-gray-700 leading-relaxed">
+      Worked fine for the first few weeks but started having connection issues. The cable seems loose now 
+      and doesn't charge consistently. Expected better quality for the price point.
+    </p>
+  </div>
+
+  <!-- Helpful vote buttons (mockup) -->
+  <footer class="flex items-center gap-4 pt-4 border-t border-gray-100">
+    <p class="text-sm text-gray-600">Was this review helpful?</p>
+    <div class="flex gap-2">
+      <button 
+        type="button" 
+        class="inline-flex items-center gap-1 px-3 py-1 text-sm text-gray-600 hover:text-gray-900 hover:bg-gray-50 rounded-md border border-gray-200 transition-colors"
+        aria-label="Mark this review as helpful"
+      >
+        <span class="text-green-600">👍</span>
+        <span>Yes (15)</span>
+      </button>
+      <button 
+        type="button" 
+        class="inline-flex items-center gap-1 px-3 py-1 text-sm text-gray-600 hover:text-gray-900 hover:bg-gray-50 rounded-md border border-gray-200 transition-colors"
+        aria-label="Mark this review as not helpful"
+      >
+        <span class="text-red-600">👎</span>
+        <span>No (3)</span>
+      </button>
+    </div>
+  </footer>
+</article>
+
+<!-- Original Aggregate Statistics Section Below -->
+<!-- This section displays comprehensive review statistics and can be integrated into product-detail.html -->
+<!-- Features: overall rating, source breakdown, histogram bars, color-blind friendly design -->
+<section aria-labelledby="aggregate-stats-heading" class="mt-8 p-6 bg-gray-50 rounded-lg">
+  <header class="text-center mb-6">
+    <h2 id="aggregate-stats-heading" class="text-2xl font-bold text-gray-900">Review Statistics</h2>
+    <p class="text-sm text-gray-600 mt-1">Aggregated from multiple sources</p>
+  </header>
+
+  <!-- Overall Rating Display -->
+  <!-- Large prominent overall rating with visual stars -->
+  <section aria-labelledby="overall-rating-heading" class="text-center mb-8">
+    <h3 id="overall-rating-heading" class="sr-only">Overall Rating</h3>
+    
+    <!-- Main rating display -->
+    <div class="mb-2">
+      <span class="text-5xl font-bold text-gray-900">4.2</span>
+      <span class="text-2xl text-gray-600">/5.0</span>
+    </div>
+    
+    <!-- Visual star representation using Unicode stars -->
+    <div class="flex justify-center items-center gap-1 mb-2" aria-label="Rated 4.2 out of 5 stars">
+      <span class="text-2xl text-amber-400" aria-hidden="true">★</span>
+      <span class="text-2xl text-amber-400" aria-hidden="true">★</span>
+      <span class="text-2xl text-amber-400" aria-hidden="true">★</span>
+      <span class="text-2xl text-amber-400" aria-hidden="true">★</span>
+      <span class="text-2xl text-gray-300" aria-hidden="true">☆</span>
+      <span class="sr-only">4.2 out of 5 stars</span>
+    </div>
+    
+    <!-- Total review count -->
+    <p class="text-lg text-gray-600">Based on <strong>125 reviews</strong></p>
+  </section>
+
+  <!-- Two-column layout for source breakdown and histogram -->
+  <!-- Responsive: stacks vertically on mobile, horizontal on tablet+ -->
+  <div class="flex flex-col md:flex-row gap-8">
+    
+    <!-- Source Breakdown -->
+    <!-- Clean table showing per-source statistics -->
+    <section aria-labelledby="source-breakdown-heading" class="flex-1">
+      <h3 id="source-breakdown-heading" class="text-lg font-semibold text-gray-900 mb-4">By Source</h3>
+      
+      <table class="w-full border-collapse">
+        <thead>
+          <tr class="border-b border-gray-200">
+            <th scope="col" class="text-left py-2 text-sm font-medium text-gray-700">Source</th>
+            <th scope="col" class="text-center py-2 text-sm font-medium text-gray-700">Rating</th>
+            <th scope="col" class="text-right py-2 text-sm font-medium text-gray-700">Reviews</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-100">
+          <!-- Amazon row -->
+          <tr>
+            <td class="py-3">
+              <span class="inline-flex items-center px-2 py-1 text-xs font-medium bg-blue-100 text-blue-800 rounded">
+                Amazon
+              </span>
+            </td>
+            <td class="py-3 text-center">
+              <div class="flex justify-center items-center gap-1">
+                <span class="text-sm font-medium">4.5</span>
+                <div class="flex gap-0.5 ml-1" aria-label="Amazon rated 4.5 out of 5 stars">
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="sr-only">4.5 out of 5 stars</span>
+                </div>
+              </div>
+            </td>
+            <td class="py-3 text-right text-sm text-gray-900">80</td>
+          </tr>
+          
+          <!-- BestBuy row -->
+          <tr>
+            <td class="py-3">
+              <span class="inline-flex items-center px-2 py-1 text-xs font-medium bg-green-100 text-green-800 rounded">
+                BestBuy
+              </span>
+            </td>
+            <td class="py-3 text-center">
+              <div class="flex justify-center items-center gap-1">
+                <span class="text-sm font-medium">3.8</span>
+                <div class="flex gap-0.5 ml-1" aria-label="BestBuy rated 3.8 out of 5 stars">
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+                  <span class="text-sm text-gray-300" aria-hidden="true">☆</span>
+                  <span class="sr-only">3.8 out of 5 stars</span>
+                </div>
+              </div>
+            </td>
+            <td class="py-3 text-right text-sm text-gray-900">45</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Rating Histogram -->
+    <!-- Visual bars showing distribution of star ratings -->
+    <section aria-labelledby="rating-histogram-heading" class="flex-1">
+      <h3 id="rating-histogram-heading" class="text-lg font-semibold text-gray-900 mb-4">Rating Distribution</h3>
+      
+      <!-- Histogram bars with proportional widths -->
+      <dl class="space-y-3">
+        <!-- 5 stars: 50 reviews (40% of 125) -->
+        <div class="flex items-center gap-3">
+          <dt class="flex items-center gap-1 w-12">
+            <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+            <span class="text-sm font-medium">5</span>
+          </dt>
+          <dd class="flex-1">
+            <div class="bg-gray-200 rounded-full h-4 overflow-hidden">
+              <div class="bg-amber-400 h-full w-[40%]" aria-label="40% of reviews are 5 stars"></div>
+            </div>
+          </dd>
+          <dd class="text-sm text-gray-600 w-8 text-right">50</dd>
+        </div>
+        
+        <!-- 4 stars: 40 reviews (32% of 125) -->
+        <div class="flex items-center gap-3">
+          <dt class="flex items-center gap-1 w-12">
+            <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+            <span class="text-sm font-medium">4</span>
+          </dt>
+          <dd class="flex-1">
+            <div class="bg-gray-200 rounded-full h-4 overflow-hidden">
+              <div class="bg-amber-400 h-full w-[32%]" aria-label="32% of reviews are 4 stars"></div>
+            </div>
+          </dd>
+          <dd class="text-sm text-gray-600 w-8 text-right">40</dd>
+        </div>
+        
+        <!-- 3 stars: 20 reviews (16% of 125) -->
+        <div class="flex items-center gap-3">
+          <dt class="flex items-center gap-1 w-12">
+            <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+            <span class="text-sm font-medium">3</span>
+          </dt>
+          <dd class="flex-1">
+            <div class="bg-gray-200 rounded-full h-4 overflow-hidden">
+              <div class="bg-amber-400 h-full w-[16%]" aria-label="16% of reviews are 3 stars"></div>
+            </div>
+          </dd>
+          <dd class="text-sm text-gray-600 w-8 text-right">20</dd>
+        </div>
+        
+        <!-- 2 stars: 10 reviews (8% of 125) -->
+        <div class="flex items-center gap-3">
+          <dt class="flex items-center gap-1 w-12">
+            <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+            <span class="text-sm font-medium">2</span>
+          </dt>
+          <dd class="flex-1">
+            <div class="bg-gray-200 rounded-full h-4 overflow-hidden">
+              <div class="bg-amber-400 h-full w-[8%]" aria-label="8% of reviews are 2 stars"></div>
+            </div>
+          </dd>
+          <dd class="text-sm text-gray-600 w-8 text-right">10</dd>
+        </div>
+        
+        <!-- 1 star: 5 reviews (4% of 125) -->
+        <div class="flex items-center gap-3">
+          <dt class="flex items-center gap-1 w-12">
+            <span class="text-sm text-amber-400" aria-hidden="true">★</span>
+            <span class="text-sm font-medium">1</span>
+          </dt>
+          <dd class="flex-1">
+            <div class="bg-gray-200 rounded-full h-4 overflow-hidden">
+              <div class="bg-amber-400 h-full w-[4%]" aria-label="4% of reviews are 1 star"></div>
+            </div>
+          </dd>
+          <dd class="text-sm text-gray-600 w-8 text-right">5</dd>
+        </div>
+      </dl>
+      
+      <!-- Histogram summary for screen readers -->
+      <p class="sr-only">
+        Rating distribution: 50 five-star reviews, 40 four-star reviews, 20 three-star reviews, 10 two-star reviews, and 5 one-star reviews.
+      </p>
+    </section>
+  </div>
+</section>

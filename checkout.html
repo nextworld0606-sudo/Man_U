@@ -1,0 +1,411 @@
+<!doctype html>
+<!--
+  checkout.html
+  Shopping cart checkout page with order summary and payment form
+  - Responsive design with Tailwind CSS
+  - Form validation and accessibility
+  - Order summary with cart items
+  - Mock payment processing
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Checkout - Complete your purchase at ShopProto" />
+    <title>Checkout - ShopProto</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom form focus styles */
+      .form-input:focus {
+        outline: none;
+        box-shadow: 0 0 0 2px rgb(99 102 241);
+        border-color: rgb(99 102 241);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200">
+      <div class="max-w-[1440px] mx-auto px-4 py-4">
+        <div class="flex items-center justify-between">
+          <a href="product-detail.html" class="text-xl font-semibold text-indigo-600">ShopProto</a>
+          <nav class="text-sm text-gray-600">
+            <a href="product-detail.html" class="hover:text-gray-900">← Back to Shopping</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-[1440px] mx-auto px-4 py-8">
+      <h1 class="text-3xl font-bold text-gray-900 mb-8">Checkout</h1>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Checkout Form -->
+        <section aria-labelledby="checkout-form-heading">
+          <h2 id="checkout-form-heading" class="text-xl font-semibold text-gray-900 mb-6">Shipping & Payment</h2>
+
+          <form id="checkout-form" class="space-y-6">
+            <!-- Shipping Information -->
+            <fieldset class="bg-white p-6 rounded-lg border border-gray-200">
+              <legend class="text-lg font-medium text-gray-900 mb-4">Shipping Information</legend>
+              
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label for="first-name" class="block text-sm font-medium text-gray-700 mb-2">
+                    First Name <span class="text-red-500">*</span>
+                  </label>
+                  <input 
+                    type="text" 
+                    id="first-name" 
+                    name="firstName"
+                    required
+                    class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                    aria-describedby="first-name-error"
+                  />
+                  <p id="first-name-error" class="mt-1 text-sm text-red-600 hidden" role="alert"></p>
+                </div>
+
+                <div>
+                  <label for="last-name" class="block text-sm font-medium text-gray-700 mb-2">
+                    Last Name <span class="text-red-500">*</span>
+                  </label>
+                  <input 
+                    type="text" 
+                    id="last-name" 
+                    name="lastName"
+                    required
+                    class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  />
+                </div>
+
+                <div class="md:col-span-2">
+                  <label for="email" class="block text-sm font-medium text-gray-700 mb-2">
+                    Email Address <span class="text-red-500">*</span>
+                  </label>
+                  <input 
+                    type="email" 
+                    id="email" 
+                    name="email"
+                    required
+                    class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  />
+                </div>
+
+                <div class="md:col-span-2">
+                  <label for="address" class="block text-sm font-medium text-gray-700 mb-2">
+                    Street Address <span class="text-red-500">*</span>
+                  </label>
+                  <input 
+                    type="text" 
+                    id="address" 
+                    name="address"
+                    required
+                    class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  />
+                </div>
+
+                <div>
+                  <label for="city" class="block text-sm font-medium text-gray-700 mb-2">
+                    City <span class="text-red-500">*</span>
+                  </label>
+                  <input 
+                    type="text" 
+                    id="city" 
+                    name="city"
+                    required
+                    class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  />
+                </div>
+
+                <div>
+                  <label for="postal-code" class="block text-sm font-medium text-gray-700 mb-2">
+                    Postal Code <span class="text-red-500">*</span>
+                  </label>
+                  <input 
+                    type="text" 
+                    id="postal-code" 
+                    name="postalCode"
+                    required
+                    class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  />
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Payment Information -->
+            <fieldset class="bg-white p-6 rounded-lg border border-gray-200">
+              <legend class="text-lg font-medium text-gray-900 mb-4">Payment Information</legend>
+              
+              <div class="space-y-4">
+                <div>
+                  <label for="card-number" class="block text-sm font-medium text-gray-700 mb-2">
+                    Card Number <span class="text-red-500">*</span>
+                  </label>
+                  <input 
+                    type="text" 
+                    id="card-number" 
+                    name="cardNumber"
+                    placeholder="1234 5678 9012 3456"
+                    required
+                    maxlength="19"
+                    class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  />
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label for="expiry" class="block text-sm font-medium text-gray-700 mb-2">
+                      Expiry Date <span class="text-red-500">*</span>
+                    </label>
+                    <input 
+                      type="text" 
+                      id="expiry" 
+                      name="expiry"
+                      placeholder="MM/YY"
+                      required
+                      maxlength="5"
+                      class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="cvv" class="block text-sm font-medium text-gray-700 mb-2">
+                      CVV <span class="text-red-500">*</span>
+                    </label>
+                    <input 
+                      type="text" 
+                      id="cvv" 
+                      name="cvv"
+                      placeholder="123"
+                      required
+                      maxlength="4"
+                      class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="cardholder-name" class="block text-sm font-medium text-gray-700 mb-2">
+                    Cardholder Name <span class="text-red-500">*</span>
+                  </label>
+                  <input 
+                    type="text" 
+                    id="cardholder-name" 
+                    name="cardholderName"
+                    required
+                    class="form-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  />
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Submit Button -->
+            <button 
+              type="submit" 
+              class="w-full bg-indigo-600 text-white py-3 px-4 rounded-md text-lg font-medium hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-colors"
+            >
+              Complete Order
+            </button>
+          </form>
+        </section>
+
+        <!-- Order Summary -->
+        <section aria-labelledby="order-summary-heading" class="lg:sticky lg:top-8">
+          <h2 id="order-summary-heading" class="text-xl font-semibold text-gray-900 mb-6">Order Summary</h2>
+
+          <div class="bg-white rounded-lg border border-gray-200 p-6">
+            <!-- Cart Items -->
+            <div id="checkout-cart-items" class="space-y-4 mb-6">
+              <!-- Items will be populated by JavaScript -->
+            </div>
+
+            <!-- Empty state -->
+            <div id="checkout-empty-cart" class="text-center py-8 text-gray-500 hidden">
+              <p>Your cart is empty</p>
+              <a href="product-detail.html" class="text-indigo-600 hover:text-indigo-800 text-sm">Continue Shopping</a>
+            </div>
+
+            <!-- Order totals -->
+            <div id="checkout-totals" class="border-t border-gray-200 pt-4 space-y-2">
+              <div class="flex justify-between text-sm">
+                <span>Subtotal:</span>
+                <span id="checkout-subtotal">$0.00</span>
+              </div>
+              <div class="flex justify-between text-sm">
+                <span>Shipping:</span>
+                <span id="checkout-shipping">$5.99</span>
+              </div>
+              <div class="flex justify-between text-sm">
+                <span>Tax:</span>
+                <span id="checkout-tax">$0.00</span>
+              </div>
+              <div class="flex justify-between text-lg font-semibold border-t border-gray-200 pt-2">
+                <span>Total:</span>
+                <span id="checkout-total">$0.00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Security notice -->
+          <div class="mt-6 p-4 bg-green-50 rounded-lg border border-green-200">
+            <div class="flex items-start">
+              <svg class="h-5 w-5 text-green-600 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-9a2 2 0 00-2-2H6a2 2 0 00-2 2v9a2 2 0 002 2zm10-12V6a2 2 0 00-2-2H8a2 2 0 00-2 2v3h8z"></path>
+              </svg>
+              <div class="ml-3">
+                <h3 class="text-sm font-medium text-green-800">Secure Checkout</h3>
+                <p class="text-sm text-green-700 mt-1">Your payment information is encrypted and secure.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="fixed inset-0 bg-gray-500 bg-opacity-75 flex items-center justify-center z-50 hidden" role="dialog" aria-labelledby="success-title" aria-modal="true">
+      <div class="bg-white rounded-lg p-6 max-w-md mx-4">
+        <div class="text-center">
+          <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green-100 mb-4">
+            <svg class="h-6 w-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+          </div>
+          <h3 id="success-title" class="text-lg font-medium text-gray-900 mb-2">Order Placed Successfully!</h3>
+          <p class="text-sm text-gray-600 mb-4">Thank you for your purchase. You will receive a confirmation email shortly.</p>
+          <button 
+            id="close-modal" 
+            class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2"
+          >
+            Continue Shopping
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      class CheckoutPage {
+        constructor() {
+          this.cart = JSON.parse(localStorage.getItem('cart') || '[]');
+          this.shippingCost = 5.99;
+          this.taxRate = 0.08; // 8% tax
+          this.init();
+        }
+
+        init() {
+          this.displayCartItems();
+          this.calculateTotals();
+          this.bindEvents();
+        }
+
+        bindEvents() {
+          // Form submission
+          document.getElementById('checkout-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            this.processOrder();
+          });
+
+          // Modal close
+          document.getElementById('close-modal').addEventListener('click', () => {
+            this.closeModal();
+          });
+
+          // Card number formatting
+          document.getElementById('card-number').addEventListener('input', (e) => {
+            this.formatCardNumber(e.target);
+          });
+
+          // Expiry formatting
+          document.getElementById('expiry').addEventListener('input', (e) => {
+            this.formatExpiry(e.target);
+          });
+        }
+
+        displayCartItems() {
+          const cartItemsContainer = document.getElementById('checkout-cart-items');
+          const emptyCart = document.getElementById('checkout-empty-cart');
+
+          if (this.cart.length === 0) {
+            cartItemsContainer.classList.add('hidden');
+            emptyCart.classList.remove('hidden');
+            return;
+          }
+
+          emptyCart.classList.add('hidden');
+          cartItemsContainer.classList.remove('hidden');
+
+          cartItemsContainer.innerHTML = this.cart.map(item => `
+            <div class="flex items-center gap-4">
+              <img src="${item.image}" alt="${item.name}" class="w-16 h-16 object-cover rounded-lg">
+              <div class="flex-1">
+                <h3 class="font-medium text-gray-900">${item.name}</h3>
+                <p class="text-sm text-gray-600">Quantity: ${item.quantity}</p>
+              </div>
+              <div class="text-right">
+                <p class="font-medium text-gray-900">$${(item.price * item.quantity).toFixed(2)}</p>
+                <p class="text-sm text-gray-600">$${item.price.toFixed(2)} each</p>
+              </div>
+            </div>
+          `).join('');
+        }
+
+        calculateTotals() {
+          const subtotal = this.cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+          const tax = subtotal * this.taxRate;
+          const total = subtotal + this.shippingCost + tax;
+
+          document.getElementById('checkout-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+          document.getElementById('checkout-tax').textContent = `$${tax.toFixed(2)}`;
+          document.getElementById('checkout-total').textContent = `$${total.toFixed(2)}`;
+        }
+
+        formatCardNumber(input) {
+          let value = input.value.replace(/\s/g, '').replace(/[^0-9]/gi, '');
+          let formattedValue = value.match(/.{1,4}/g)?.join(' ') || value;
+          input.value = formattedValue;
+        }
+
+        formatExpiry(input) {
+          let value = input.value.replace(/\D/g, '');
+          if (value.length >= 2) {
+            value = value.substring(0, 2) + '/' + value.substring(2, 4);
+          }
+          input.value = value;
+        }
+
+        processOrder() {
+          // Show loading state
+          const submitButton = document.querySelector('button[type="submit"]');
+          const originalText = submitButton.textContent;
+          submitButton.textContent = 'Processing...';
+          submitButton.disabled = true;
+
+          // Simulate processing time
+          setTimeout(() => {
+            // Clear cart
+            localStorage.removeItem('cart');
+            
+            // Show success modal
+            document.getElementById('success-modal').classList.remove('hidden');
+            
+            // Reset button
+            submitButton.textContent = originalText;
+            submitButton.disabled = false;
+          }, 2000);
+        }
+
+        closeModal() {
+          document.getElementById('success-modal').classList.add('hidden');
+          // Redirect to product page
+          window.location.href = 'product-detail.html';
+        }
+      }
+
+      // Initialize checkout page
+      new CheckoutPage();
+    </script>
+  </body>
+</html>
